@@ -6,11 +6,12 @@ import { Routes, Route } from "react-router-dom";
 import FeaturedProducts from "./components/FeaturedProducts";
 import AllProducts from "./components/All-Products";
 import Navbar from "./components/NavBar";
+// import Navbar from "./components/NavBar";
 
 const App=()=> {
   return (
     <div>
-      <Navbar />
+      <Navbar/>
 
       <Routes>
         <Route path="/" element={<Home />} />
